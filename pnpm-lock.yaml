@@ -172,10 +172,10 @@ importers:
     devDependencies:
       '@standard-config/prettier':
         specifier: ^1.23.1
-        version: 1.23.1(prettier@3.10.1)
+        version: 1.23.1(prettier@3.10.2)
       prettier:
-        specifier: ^3.10.1
-        version: 3.10.1
+        specifier: ^3.10.2
+        version: 3.10.2
       simple-git-hooks:
         specifier: ^2.14.0
         version: 2.14.0
@@ -511,8 +511,8 @@ packages:
     peerDependencies:
       prettier: '>=3'
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -618,16 +618,16 @@ snapshots:
       '@reteps/dockerfmt-linux-arm64': 0.5.4
       '@reteps/dockerfmt-linux-x64': 0.5.4
 
-  '@standard-config/prettier@1.23.1(prettier@3.10.1)':
+  '@standard-config/prettier@1.23.1(prettier@3.10.2)':
     dependencies:
       '@prettier/plugin-oxc': 0.2.4
-      prettier: 3.10.1
-      prettier-plugin-expand-json: 1.2.1(prettier@3.10.1)
-      prettier-plugin-markdown-html: 1.6.2(prettier@3.10.1)
-      prettier-plugin-pkg: 0.22.1(prettier@3.10.1)
-      prettier-plugin-sh: 0.20.2(prettier@3.10.1)
-      prettier-plugin-sort-json: 4.2.0(prettier@3.10.1)
-      prettier-plugin-yaml: 1.3.2(prettier@3.10.1)
+      prettier: 3.10.2
+      prettier-plugin-expand-json: 1.2.1(prettier@3.10.2)
+      prettier-plugin-markdown-html: 1.6.2(prettier@3.10.2)
+      prettier-plugin-pkg: 0.22.1(prettier@3.10.2)
+      prettier-plugin-sh: 0.20.2(prettier@3.10.2)
+      prettier-plugin-sort-json: 4.2.0(prettier@3.10.2)
+      prettier-plugin-yaml: 1.3.2(prettier@3.10.2)
 
   '@typescript/typescript-aix-ppc64@7.1.0-beta':
     optional: true
@@ -716,34 +716,34 @@ snapshots:
       '@oxc-parser/binding-win32-ia32-msvc': 0.158.0
       '@oxc-parser/binding-win32-x64-msvc': 0.158.0
 
-  prettier-plugin-expand-json@1.2.1(prettier@3.10.1):
+  prettier-plugin-expand-json@1.2.1(prettier@3.10.2):
     dependencies:
-      prettier: 3.10.1
+      prettier: 3.10.2
 
-  prettier-plugin-markdown-html@1.6.2(prettier@3.10.1):
+  prettier-plugin-markdown-html@1.6.2(prettier@3.10.2):
     dependencies:
-      prettier: 3.10.1
+      prettier: 3.10.2
 
-  prettier-plugin-pkg@0.22.1(prettier@3.10.1):
+  prettier-plugin-pkg@0.22.1(prettier@3.10.2):
     dependencies:
-      prettier: 3.10.1
+      prettier: 3.10.2
 
-  prettier-plugin-sh@0.20.2(prettier@3.10.1):
+  prettier-plugin-sh@0.20.2(prettier@3.10.2):
     dependencies:
       '@reteps/dockerfmt': 0.5.4
-      prettier: 3.10.1
+      prettier: 3.10.2
       sh-syntax: 0.7.0
 
-  prettier-plugin-sort-json@4.2.0(prettier@3.10.1):
+  prettier-plugin-sort-json@4.2.0(prettier@3.10.2):
     dependencies:
-      prettier: 3.10.1
+      prettier: 3.10.2
 
-  prettier-plugin-yaml@1.3.2(prettier@3.10.1):
+  prettier-plugin-yaml@1.3.2(prettier@3.10.2):
     dependencies:
-      prettier: 3.10.1
+      prettier: 3.10.2
       yaml: 2.9.1
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   sh-syntax@0.7.0: {}
 
