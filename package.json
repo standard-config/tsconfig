@@ -40,7 +40,7 @@
 		}
 	},
 	"peerDependencies": {
-		"typescript": ">=7.1.0-0 || >=7.1.1-0"
+		"typescript": ">=7.1.2"
 	},
 	"peerDependenciesMeta": {
 		"typescript": {
@@ -51,7 +51,7 @@
 		"@standard-config/prettier": "^1.23.1",
 		"prettier": "^3.10.3",
 		"simple-git-hooks": "^2.14.0",
-		"typescript": "^7.1.1-rc"
+		"typescript": "^7.1.2"
 	},
 	"scripts": {
 		"fix": "pnpm format",
