@@ -1,6 +1,6 @@
 {
 	"name": "@standard-config/tsconfig",
-	"version": "3.2.0",
+	"version": "4.0.0",
 	"description": "Strict config for modern TypeScript runtimes",
 	"license": "MIT",
 	"author": {
@@ -14,6 +14,7 @@
 		"url": "git+https://github.com/standard-config/tsconfig.git"
 	},
 	"keywords": [
+		"es2026",
 		"nodenext",
 		"noemit",
 		"standard-config",
